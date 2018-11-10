@@ -54,3 +54,9 @@ dependencies {
     compileOnly 'com.github.Dot-Rar:DependencyManager:master-SNAPSHOT'
 }
 ```
+
+Then, add the following to your `plugin.yml` and instruct users to install [DependencyManager](https://www.spigotmc.org/resources/dependencymanager.62275/) on their servers:
+```yaml
+depend:  
+  - DependencyManager
+```
