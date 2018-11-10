@@ -40,4 +40,5 @@ dependency.load(() -> { // On complete
 
 Or as a one-liner:
 ```java
-dependency.load(this::start, Throwable::printStackTrace);```
+dependency.load(this::start, Throwable::printStackTrace);
+```
