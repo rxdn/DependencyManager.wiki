@@ -1,5 +1,5 @@
  - [**Home**](https://github.com/Dot-Rar/DependencyManager/wiki)
- - Using DependencyManager with different Maven repositories
+ - Using DependencyManager
    - [**Bintray / JCenter**](https://github.com/Dot-Rar/DependencyManager/wiki/Bintray---JCenter)
    - [**JitPack**](https://github.com/Dot-Rar/DependencyManager/wiki/JitPack)
    - [**Adding a Tier**](https://github.com/Dot-Rar/Envoys/wiki/Adding-a-Tier)
