@@ -2,5 +2,4 @@
  - Using DependencyManager
    - [**Bintray / JCenter**](https://github.com/Dot-Rar/DependencyManager/wiki/Bintray---JCenter)
    - [**JitPack**](https://github.com/Dot-Rar/DependencyManager/wiki/JitPack)
-   - [**Adding a Tier**](https://github.com/Dot-Rar/Envoys/wiki/Adding-a-Tier)
    - [**Nexus (Maven Central, Sonatype, etc)**](https://github.com/Dot-Rar/DependencyManager/wiki/Nexus-(Maven-Central,-Sonatype,-etc))
